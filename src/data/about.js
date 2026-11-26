@@ -12,7 +12,7 @@ export const aboutInfo = [
 ]
 
 export const stats = [
-  { value: '13', label: 'Projects' },
+  { value: '15+', label: 'Projects' },
   { value: '10+', label: 'Technologies' },
   { value: '2+', label: 'Years Coding' },
 ]
@@ -23,13 +23,13 @@ export const skillBars = [
   { name: 'JavaScript', level: 70 },
   { name: 'Tailwind CSS', level: 70},
   { name: 'Bootstrap CSS Framework', level: 70},
-  { name: 'React.js', level: 70 },
-  { name: 'Python & FastAPI', level: 70 },
-  { name: 'Django', level: 50},
+  { name: 'React.js', level: 60 },
+  { name: 'Python & FastAPI', level: 60 },
+  { name: 'Django', level: 70},
   { name: 'MongoDB & PostgreSQL', level: 50 },
   { name: 'Node.js & Express', level: 70},
-  { name: 'Tools & Platforms: Git, Github, Docker',level: 80},
-  { name: 'DevOps & Infrastructure: GitHub Actions', level: 80},
+  { name: 'Tools & Platforms: Git, Github, Docker',level: 50},
+  { name: 'DevOps & Infrastructure: GitHub Actions', level: 50},
 ]
 
 export const rating = 3.5

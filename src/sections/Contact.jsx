@@ -39,7 +39,7 @@ export default function Contact() {
     <section id="contact" className="section-pad">
       <Container>
         <SectionTitle first="CON" second="TACT"
-          subtitle="Get in touch with me anytime." />
+          subtitle="Let's connect, collaborate, and bring innovative ideas to life." />
         <Row className="g-4">
           <Col lg={5}>
             <div className="soft-card h-100">

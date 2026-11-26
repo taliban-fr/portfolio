@@ -20,7 +20,7 @@ export default function Projects() {
           <span className="eyebrow">Projects</span>
           <h2 className="display-5 fw-bold mt-3">My Work</h2>
           <p className="text-secondary mx-auto" style={{ maxWidth: 560 }}>
-            A selection of things I've designed and built.
+            Explore a collection of projects that showcase my technical expertise, creativity, and passion for building innovative digital solutions. Each project reflects my commitment to writing quality code, solving real-world problems, and creating meaningful user experiences.
           </p>
         </div>
 

@@ -8,7 +8,17 @@ export const projects = [
     tags: ['Python', 'FastAPI', 'SQLite'],
     year: '2026',
     github: 'https://github.com/taliban-fr/BrewHaven--Coffee-Shop',
-    live: 'https://lnkd.in/dRpwTNy5', 
+    live: 'https://brewhaven-shop.netlify.app', 
+  },
+  {
+     title: 'Mortel Adventures ',
+    category: 'Full-Stack',
+    description: 'A travel and adventure website for a Nairobi-based tour company.',
+    image: '/projects/mr.png',
+    tags: ['Django','Bootstrap','HTML5', 'CSS3','JavaScript'],
+    year: '2026',
+    github: 'https://github.com/taliban-fr/Mortel_Adventures',
+    live: 'https://nowyouknowmik3.pythonanywhere.com',
   },
    {
     title: 'AJ Media Productions',

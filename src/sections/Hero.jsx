@@ -6,10 +6,10 @@ import OrbitSkills from '../components/OrbitSkills'
 import useTypewriter from '../hooks/useTypewriter'
 
 const roles = [
-  'Full-Stack Engineer',
+  'Full-Stack Software Developer',
   'Front-end Developer',
   'Backend Developer',
-  'UI/UX Designer',
+  'Virtual Assistant',
 
 
 

@@ -24,7 +24,7 @@ export default function About() {
           <Col lg={4}>
             <div className="soft-card profile-card">
               <div className="avatar-wrap">
-                <img src="/prof.jpeg" alt="Mike Kioko" className="avatar" />
+                <img src="/pro.jpeg" alt="Mike Kioko" className="avatar" />
                 <span className="avatar-dot" />
               </div>
               <h4 className="mb-1">Mike Kioko</h4>
